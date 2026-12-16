@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T20:09:40.889478+00:00",
+  "last_updated": "2026-12-16T12:13:39.026695+00:00",
   "kpis": {
     "total_ca_eur": 213651.8,
     "total_transactions": 7325,
@@ -18,7 +18,7 @@
     "target_annual_eur": 250000,
     "gap_eur": 36348.2,
     "progress_pct": 85.5,
-    "current_month_projection_eur": 15345.87,
+    "current_month_projection_eur": 14386.75,
     "needed_monthly_eur": 36348.2,
     "months_analyzed": 13
   },
