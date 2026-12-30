@@ -1,25 +1,25 @@
 {
-  "last_updated": "2026-12-29T08:01:35.077602+00:00",
+  "last_updated": "2026-12-30T07:47:37.468768+00:00",
   "kpis": {
-    "total_ca_eur": 221289.13,
-    "total_transactions": 7618,
-    "avg_ticket_eur": 29.05,
+    "total_ca_eur": 221729.1,
+    "total_transactions": 7640,
+    "avg_ticket_eur": 29.02,
     "total_tva_marge_eur": 898.51,
-    "total_tva_normale_estimated_eur": 34314.36,
-    "total_tva_collectee_eur": 35212.86,
+    "total_tva_normale_estimated_eur": 34387.68,
+    "total_tva_collectee_eur": 35286.19,
     "total_ca_occasion_eur": 15403.0,
     "total_ca_neuf_eur": 0.0,
-    "total_ca_accessoire_reparation_eur": 204624.24,
-    "total_ca_libre_eur": 1261.89,
-    "total_ca_tva_normale_eur": 205886.13,
+    "total_ca_accessoire_reparation_eur": 205034.21,
+    "total_ca_libre_eur": 1291.89,
+    "total_ca_tva_normale_eur": 206326.1,
     "tva_match_rate_pct": 0.0,
-    "payments_with_items": 7617,
-    "payments_with_category": 7377,
+    "payments_with_items": 7639,
+    "payments_with_category": 7398,
     "target_annual_eur": 250000,
-    "gap_eur": 28710.87,
-    "progress_pct": 88.5,
-    "current_month_projection_eur": 16101.56,
-    "needed_monthly_eur": 28710.87,
+    "gap_eur": 28270.9,
+    "progress_pct": 88.7,
+    "current_month_projection_eur": 16019.48,
+    "needed_monthly_eur": 28270.9,
     "months_analyzed": 13
   },
   "monthly": [
@@ -217,19 +217,19 @@
     },
     {
       "month": "2026-12",
-      "ca_eur": 15062.75,
-      "transactions": 572,
-      "avg_ticket": 26.33,
+      "ca_eur": 15502.72,
+      "transactions": 594,
+      "avg_ticket": 26.1,
       "ca_occasion_eur": 0.0,
       "ca_neuf_eur": 0.0,
-      "ca_accessoire_reparation_eur": 14954.14,
-      "ca_libre_eur": 108.61,
-      "ca_tva_normale_eur": 15062.75,
+      "ca_accessoire_reparation_eur": 15364.11,
+      "ca_libre_eur": 138.61,
+      "ca_tva_normale_eur": 15502.72,
       "tva_marge_real_eur": 0.0,
       "tva_marge_estimated_eur": 0.0,
       "tva_marge_total_eur": 0.0,
-      "tva_normale_estimated_eur": 2510.46,
-      "tva_collectee_total_eur": 2510.46
+      "tva_normale_estimated_eur": 2583.79,
+      "tva_collectee_total_eur": 2583.79
     }
   ],
   "by_day": [
@@ -241,9 +241,9 @@
     },
     {
       "day": "Mardi",
-      "ca_eur": 24995.76,
-      "transactions": 878,
-      "avg_ticket": 28.47
+      "ca_eur": 25435.73,
+      "transactions": 900,
+      "avg_ticket": 28.26
     },
     {
       "day": "Mercredi",
@@ -279,12 +279,12 @@
   "by_method": [
     {
       "method": "CARD",
-      "ca_eur": 183035.37,
+      "ca_eur": 183455.34,
       "pct": 82.7
     },
     {
       "method": "CASH",
-      "ca_eur": 38253.76,
+      "ca_eur": 38273.76,
       "pct": 17.3
     },
     {
@@ -296,23 +296,23 @@
   "ticket_distribution": [
     {
       "range": "< 10€",
-      "count": 706,
-      "ca_eur": 3647.44
+      "count": 710,
+      "ca_eur": 3668.34
     },
     {
       "range": "10-25€",
-      "count": 4467,
-      "ca_eur": 69543.08
+      "count": 4480,
+      "ca_eur": 69743.36
     },
     {
       "range": "25-50€",
-      "count": 1627,
-      "ca_eur": 54927.96
+      "count": 1631,
+      "ca_eur": 55067.75
     },
     {
       "range": "50-100€",
-      "count": 514,
-      "ca_eur": 38111.92
+      "count": 515,
+      "ca_eur": 38190.92
     },
     {
       "range": "100-200€",
@@ -328,19 +328,19 @@
   "by_category": [
     {
       "category": "NKD REPARATION",
-      "ca_eur": 56558.5
+      "ca_eur": 56677.4
     },
     {
       "category": "PALM",
-      "ca_eur": 46807.97
+      "ca_eur": 46857.95
     },
     {
       "category": "NKD ACCESSOIRES",
-      "ca_eur": 33931.45
+      "ca_eur": 33997.35
     },
     {
       "category": "COQUES",
-      "ca_eur": 21418.97
+      "ca_eur": 21545.17
     },
     {
       "category": "TELEPHONE OCCASION",
@@ -356,7 +356,7 @@
     },
     {
       "category": "Sans catégorie",
-      "ca_eur": 7286.75
+      "ca_eur": 7316.75
     },
     {
       "category": "ACHAT VENTE TELEPHONE",
@@ -372,7 +372,7 @@
     },
     {
       "category": "CABLES",
-      "ca_eur": 4009.23
+      "ca_eur": 4024.13
     },
     {
       "category": "COQUE SILICONE",
@@ -396,7 +396,7 @@
     },
     {
       "category": "CONNECTEUR CHARGE TELEPHONE",
-      "ca_eur": 583.99
+      "ca_eur": 633.98
     },
     {
       "category": "REPARATION CONSOLE",
@@ -434,14 +434,14 @@
     },
     {
       "name": "PALM ORIGINAL CLAIR 1 FACE",
-      "ca_eur": 5480.15,
-      "qty": 278.0,
+      "ca_eur": 5520.13,
+      "qty": 280.0,
       "tva_class": "accessoire_reparation"
     },
     {
       "name": "VERRE TREMPE IPHONE CLAIR AVEC POSE",
-      "ca_eur": 4238.0,
-      "qty": 284.0,
+      "ca_eur": 4268.0,
+      "qty": 286.0,
       "tva_class": "accessoire_reparation"
     },
     {
@@ -458,8 +458,8 @@
     },
     {
       "name": "VERRE TREMPE IPHONE ANTI-ESPION AVCE POSE",
-      "ca_eur": 3069.75,
-      "qty": 205.0,
+      "ca_eur": 3084.75,
+      "qty": 206.0,
       "tva_class": "accessoire_reparation"
     },
     {
