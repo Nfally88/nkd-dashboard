@@ -1,25 +1,25 @@
 {
-  "last_updated": "2026-12-30T07:47:37.468768+00:00",
+  "last_updated": "2026-12-31T07:51:12.487390+00:00",
   "kpis": {
-    "total_ca_eur": 221729.1,
-    "total_transactions": 7640,
-    "avg_ticket_eur": 29.02,
+    "total_ca_eur": 222723.99,
+    "total_transactions": 7667,
+    "avg_ticket_eur": 29.05,
     "total_tva_marge_eur": 898.51,
-    "total_tva_normale_estimated_eur": 34387.68,
-    "total_tva_collectee_eur": 35286.19,
+    "total_tva_normale_estimated_eur": 34553.5,
+    "total_tva_collectee_eur": 35452.01,
     "total_ca_occasion_eur": 15403.0,
     "total_ca_neuf_eur": 0.0,
-    "total_ca_accessoire_reparation_eur": 205034.21,
+    "total_ca_accessoire_reparation_eur": 206029.1,
     "total_ca_libre_eur": 1291.89,
-    "total_ca_tva_normale_eur": 206326.1,
+    "total_ca_tva_normale_eur": 207320.99,
     "tva_match_rate_pct": 0.0,
-    "payments_with_items": 7639,
-    "payments_with_category": 7398,
+    "payments_with_items": 7666,
+    "payments_with_category": 7425,
     "target_annual_eur": 250000,
-    "gap_eur": 28270.9,
-    "progress_pct": 88.7,
-    "current_month_projection_eur": 16019.48,
-    "needed_monthly_eur": 28270.9,
+    "gap_eur": 27276.01,
+    "progress_pct": 89.1,
+    "current_month_projection_eur": 16497.61,
+    "needed_monthly_eur": 27276.01,
     "months_analyzed": 13
   },
   "monthly": [
@@ -217,19 +217,19 @@
     },
     {
       "month": "2026-12",
-      "ca_eur": 15502.72,
-      "transactions": 594,
-      "avg_ticket": 26.1,
+      "ca_eur": 16497.61,
+      "transactions": 621,
+      "avg_ticket": 26.57,
       "ca_occasion_eur": 0.0,
       "ca_neuf_eur": 0.0,
-      "ca_accessoire_reparation_eur": 15364.11,
+      "ca_accessoire_reparation_eur": 16359.0,
       "ca_libre_eur": 138.61,
-      "ca_tva_normale_eur": 15502.72,
+      "ca_tva_normale_eur": 16497.61,
       "tva_marge_real_eur": 0.0,
       "tva_marge_estimated_eur": 0.0,
       "tva_marge_total_eur": 0.0,
-      "tva_normale_estimated_eur": 2583.79,
-      "tva_collectee_total_eur": 2583.79
+      "tva_normale_estimated_eur": 2749.6,
+      "tva_collectee_total_eur": 2749.6
     }
   ],
   "by_day": [
@@ -247,9 +247,9 @@
     },
     {
       "day": "Mercredi",
-      "ca_eur": 28538.35,
-      "transactions": 932,
-      "avg_ticket": 30.62
+      "ca_eur": 29533.24,
+      "transactions": 959,
+      "avg_ticket": 30.8
     },
     {
       "day": "Jeudi",
@@ -279,12 +279,12 @@
   "by_method": [
     {
       "method": "CARD",
-      "ca_eur": 183455.34,
+      "ca_eur": 184169.34,
       "pct": 82.7
     },
     {
       "method": "CASH",
-      "ca_eur": 38273.76,
+      "ca_eur": 38554.65,
       "pct": 17.3
     },
     {
@@ -296,63 +296,63 @@
   "ticket_distribution": [
     {
       "range": "< 10€",
-      "count": 710,
-      "ca_eur": 3668.34
+      "count": 712,
+      "ca_eur": 3676.24
     },
     {
       "range": "10-25€",
-      "count": 4480,
-      "ca_eur": 69743.36
+      "count": 4496,
+      "ca_eur": 70016.29
     },
     {
       "range": "25-50€",
-      "count": 1631,
-      "ca_eur": 55067.75
+      "count": 1634,
+      "ca_eur": 55177.81
     },
     {
       "range": "50-100€",
-      "count": 515,
-      "ca_eur": 38190.92
+      "count": 518,
+      "ca_eur": 38385.92
     },
     {
       "range": "100-200€",
-      "count": 236,
-      "ca_eur": 33680.3
+      "count": 238,
+      "ca_eur": 33880.3
     },
     {
       "range": "200€+",
-      "count": 68,
-      "ca_eur": 21378.43
+      "count": 69,
+      "ca_eur": 21587.43
     }
   ],
   "by_category": [
     {
       "category": "NKD REPARATION",
-      "ca_eur": 56677.4
+      "ca_eur": 56911.4
     },
     {
       "category": "PALM",
-      "ca_eur": 46857.95
+      "ca_eur": 46924.92
     },
     {
       "category": "NKD ACCESSOIRES",
-      "ca_eur": 33997.35
+      "ca_eur": 34201.6
     },
     {
       "category": "COQUES",
-      "ca_eur": 21545.17
+      "ca_eur": 21740.94
+    },
+    {
+      "category": "ARRIERE TELPEHONE",
+      "ca_eur": 11064.55
     },
     {
       "category": "TELEPHONE OCCASION",
       "ca_eur": 10706.1
     },
     {
-      "category": "ARRIERE TELPEHONE",
-      "ca_eur": 10548.55
-    },
-    {
       "category": "BATTERIE TELEPHONE",
-      "ca_eur": 9403.99
+      "ca_eur": 9482.99
     },
     {
       "category": "Sans catégorie",
@@ -372,7 +372,7 @@
     },
     {
       "category": "CABLES",
-      "ca_eur": 4024.13
+      "ca_eur": 4051.93
     },
     {
       "category": "COQUE SILICONE",
@@ -434,20 +434,20 @@
     },
     {
       "name": "PALM ORIGINAL CLAIR 1 FACE",
-      "ca_eur": 5520.13,
-      "qty": 280.0,
+      "ca_eur": 5560.11,
+      "qty": 282.0,
       "tva_class": "accessoire_reparation"
     },
     {
       "name": "VERRE TREMPE IPHONE CLAIR AVEC POSE",
-      "ca_eur": 4268.0,
-      "qty": 286.0,
+      "ca_eur": 4282.25,
+      "qty": 287.0,
       "tva_class": "accessoire_reparation"
     },
     {
       "name": "VERRE TREMPE IPHONE CLAIR",
-      "ca_eur": 4193.4,
-      "qty": 421.0,
+      "ca_eur": 4223.4,
+      "qty": 424.0,
       "tva_class": "accessoire_reparation"
     },
     {
@@ -458,8 +458,8 @@
     },
     {
       "name": "VERRE TREMPE IPHONE ANTI-ESPION AVCE POSE",
-      "ca_eur": 3084.75,
-      "qty": 206.0,
+      "ca_eur": 3099.75,
+      "qty": 207.0,
       "tva_class": "accessoire_reparation"
     },
     {
@@ -475,15 +475,15 @@
       "tva_class": "accessoire_reparation"
     },
     {
-      "name": "PALM ANTI ESPION MATE 2 FACES",
-      "ca_eur": 2254.17,
-      "qty": 55.0,
+      "name": "PALM ORIGINAL MATE 1 FACE",
+      "ca_eur": 2259.27,
+      "qty": 104.0,
       "tva_class": "accessoire_reparation"
     },
     {
-      "name": "PALM ORIGINAL MATE 1 FACE",
-      "ca_eur": 2237.28,
-      "qty": 103.0,
+      "name": "PALM ANTI ESPION MATE 2 FACES",
+      "ca_eur": 2254.17,
+      "qty": 55.0,
       "tva_class": "accessoire_reparation"
     },
     {
@@ -506,8 +506,8 @@
     },
     {
       "name": "VENTOUSE",
-      "ca_eur": 1990.29,
-      "qty": 403.0,
+      "ca_eur": 1995.29,
+      "qty": 404.0,
       "tva_class": "accessoire_reparation"
     },
     {
